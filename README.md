@@ -18,7 +18,7 @@ This repository is maintained under `@lgcorzo` as part of a sovereign, high-avai
 1. **Full Supply-Chain Autonomy**: Eliminates dependency on upstream licensing shifts, unannounced deprecations, or sudden repository archived status, ensuring long-term operational predictability.
 2. **Dark Gravity Factory Core Integration**: Serves as the critical high-performance HTTP router and multiplexer matching incoming S3 REST, STS, Admin, Health, and Internal Peer API routes across the storage stack.
 3. **Compliance & Security Guarantees**: Maintained under zero-CVE SLAs with continuous automated scanning (CodeQL, GoSec, Govulncheck) to maintain compliance with EU AI Act, SOC 2 Type II, and ISO 25059 standards.
-4. **Ecosystem Interoperability**: Engineered for native integration across all 38 repositories in `@lgcorzo` (including MinIO Server, MC, KES, Operator, DirectPV, Console, and SIMD-accelerated libraries).
+4. **Ecosystem Interoperability**: Engineered for native integration across the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem (including MinIO Server, MC, KES, Operator, DirectPV, Console, and SIMD-accelerated libraries).
 
 ---
 
@@ -51,48 +51,16 @@ This repository is maintained under `@lgcorzo` as part of a sovereign, high-avai
 
 ---
 
-## Sovereign Ecosystem Repositories (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-| Category | Repository | Description | Sovereign Role |
-| :--- | :--- | :--- | :--- |
-| **Core Storage** | `lgcorzo/minio` | High-Performance Object Storage Server | Central Storage Node |
-| **Core Storage** | `lgcorzo/mc` | MinIO Client & Management CLI | Administrative Operations |
-| **Networking & Routing** | `lgcorzo/mux` | High-Performance Request Router & Dispatcher | S3 REST / STS API Router |
-| **Security & KMS** | `lgcorzo/kes` | Key Encryption Service | Cryptographic Key Management |
-| **Security & KMS** | `lgcorzo/kms-go` | KMS Client Library | KMS Integration |
-| **Orchestration** | `lgcorzo/operator` | MinIO Kubernetes Operator | K8s Lifecycle Automation |
-| **Orchestration** | `lgcorzo/directpv` | Direct-Attached Storage CSI Driver | High-Speed Volume Provisioning |
-| **Management UI** | `lgcorzo/console` | Web-Based Administration Portal | Storage Stack Dashboard |
-| **Utilities & SDKs** | `lgcorzo/minio-go` | Go Client SDK for Amazon S3 | Application Data Access |
-| **Utilities & SDKs** | `lgcorzo/madmin-go` | Go Client SDK for MinIO Admin | Management Automation |
-| **Utilities & SDKs** | `lgcorzo/pkg` | Shared Utility Functions & Helpers | Core Helper Functions |
-| **SIMD & Acceleration** | `lgcorzo/sha256-simd` | Hardware-Accelerated SHA-256 | High-Speed Hashing |
-| **SIMD & Acceleration** | `lgcorzo/blake2b-simd` | Hardware-Accelerated BLAKE2b | Fast Cryptographic Hashing |
-| **SIMD & Acceleration** | `lgcorzo/md5-simd` | Hardware-Accelerated MD5 | Parallel MD5 Computation |
-| **SIMD & Acceleration** | `lgcorzo/simdjson-go` | SIMD-Accelerated JSON Parser | High-Throughput Metadata Parsing |
-| **Ecosystem Core** | `lgcorzo/s3select` | S3 Select Query Engine | In-Memory Data Filtering |
-| **Ecosystem Core** | `lgcorzo/dsimd` | Dynamic SIMD Dispatch | Runtime Hardware Optimization |
-| **Ecosystem Core** | `lgcorzo/csv` | Fast CSV Reader & Writer | Tabular Data Processing |
-| **Ecosystem Core** | `lgcorzo/parquet-go` | Parquet File Format Library | Analytics Format Integration |
-| **Ecosystem Core** | `lgcorzo/zip` | Streaming ZIP Engine | Archive Manipulation |
-| **Ecosystem Core** | `lgcorzo/certgen` | TLS Certificate Generator | Dev/Prod PKI Tooling |
-| **Ecosystem Core** | `lgcorzo/sidekick` | High-Performance HTTP Load Balancer | Edge Traffic Distribution |
-| **Ecosystem Core** | `lgcorzo/warp` | S3 Benchmarking Tool | Throughput & IOPS Testing |
-| **Ecosystem Core** | `lgcorzo/aip` | Automated Installation Package | Zero-Touch Deployment |
-| **Ecosystem Core** | `lgcorzo/mcp` | MinIO Control Protocol | Inter-Node Control Bus |
-| **Ecosystem Core** | `lgcorzo/mvs` | MinIO Versioning System | Object Lifecycle & Delta Engine |
-| **Ecosystem Core** | `lgcorzo/event-notification` | Event Streaming System | Asynchronous Event Pipelines |
-| **Ecosystem Core** | `lgcorzo/bucket-replication` | Cross-Region Replication Engine | Multi-Cloud Synchronization |
-| **Ecosystem Core** | `lgcorzo/ilm` | Information Lifecycle Management | Data Tiering & Expiration |
-| **Ecosystem Core** | `lgcorzo/iam` | Identity and Access Management | Multi-Tenant Authorization |
-| **Ecosystem Core** | `lgcorzo/observability` | Prometheus & Tracing Integration | Telemetry Engine |
-| **Ecosystem Core** | `lgcorzo/audit-logging` | Structured Audit Log Dispatcher | Compliance Logging |
-| **Ecosystem Core** | `lgcorzo/s3-api-tests` | Conformance Test Suite | S3 API Compatibility Verification |
-| **Ecosystem Core** | `lgcorzo/benchmarks` | Micro-Benchmark Suite | Low-Level Performance Tuning |
-| **Ecosystem Core** | `lgcorzo/helm-charts` | Sovereign Helm Deployment Charts | Cloud-Native Deployment |
-| **Ecosystem Core** | `lgcorzo/terraform-provider` | Infrastructure as Code Provider | Automated Provisioning |
-| **Ecosystem Core** | `lgcorzo/container-images` | Hardened Container Base Images | Zero-CVE Runtime Containers |
-| **Ecosystem Core** | `lgcorzo/dark-gravity-sdk` | Dark Gravity Factory Agent SDK | AI Pipeline Integration |
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
+
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ---
 
